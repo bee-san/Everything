@@ -1,4 +1,7 @@
 # Everything
+
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 I designed this program as a test of my skills and out of boredom
 A friend of mine asked me during a counterstrike game what (insert word here) is backwards
 I designed this program to quickly find and solve this problem at the press of a key bind
