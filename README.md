@@ -1,6 +1,6 @@
 # Everything
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 I designed this program as a test of my skills and out of boredom
 A friend of mine asked me during a counterstrike game what (insert word here) is backwards
